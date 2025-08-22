@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .caixa1 {
+
+            background-color: aqua;
+            border: 1px solid blue;
+            padding: 20px;
+            margin: 10px;
+            height: 100px;
+            width: 300px;
+          
+        }
+    </style>
+</head>
+<body>
+    <div class="caixa1">
+       <div class="caixa2">
+       <h1>Login</h1>
+        <form action="/login" method="POST">
+            <div style="margin-bottom: 16px;">
+                <label for="username">Usuário:</label><br>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div style="margin-bottom: 16px;">
+                <label for="password">Senha:</label><br>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit">Entrar</button>
+        </form>
+
+       </div>
+    </div> 
+</body>
+</html>

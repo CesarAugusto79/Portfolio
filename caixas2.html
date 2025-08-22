@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <style>
+        .conteudo{
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .caixa1 {
+            background-color: yellow;
+            flex: 1;
+            padding: 20px;
+            margin: 10px;
+            border: 1px solid blue;
+            border-radius: 5px;
+        }
+        .caixa2 {
+            background-color: yellow;
+            flex: 1;
+            padding: 20px;
+            margin: 10px;
+            border: 1px solid blue;
+            border-radius: 5px;
+            .caixa3 {
+                background-color: yellow;
+                flex: 1;
+                padding: 20px;
+                margin: 10px;
+                border: 1px solid blue;
+                border-radius: 5px;
+            }
+            header {
+                background-color: grey;
+                color: white;
+                padding: 20px;
+                text-align: center;
+                border-radius: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="caixa1">
+            <h1>Conteúdo 1</h1>
+            <p>Documento padrão</p>
+        </div>
+        <div class="caixa2">
+            <h1>Conteúdo 2</h1>
+            <p>Para adicionar informações específicas</p>
+        </div>
+        <div class="caixa3">
+            <h1>Conteúdo 3</h1>
+            <p>Informações extras</p>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#conteudo1">Conteúdo 1</a></li>
+                <li><a href="#conteudo2">Conteúdo 2</a></li>
+                <li><a href="#conteudo3">Conteúdo 3</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>
